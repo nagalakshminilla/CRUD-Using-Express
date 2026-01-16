@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "course": "Computer Science",
+    "year": 2
+  },
+  {
+    "id": 2,
+    "name": "Priya Patel",
+    "course": "Electrical Engineering",
+    "year": 3
+  },
+  {
+    "id": 3,
+    "name": "Amit Kumar",
+    "course": "Mechanical Engineering",
+    "year": 1
+  },
+  {
+    "id": 4,
+    "name": "Sneha Reddy",
+    "course": "Civil Engineering",
+    "year": 4
+  },
+  {
+    "id": 5,
+    "name": "Rajesh Gupta",
+    "course": "Computer Science",
+    "year": 2
+  }
+]
